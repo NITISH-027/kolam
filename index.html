@@ -79,18 +79,7 @@ html{overflow-x:clip}
   .js .hero .wordmark{animation:wmSettle linear both;animation-timeline:view(block);animation-range:exit 0% exit 65%}
 }
 @keyframes wmSettle{from{transform:translateY(0)}to{transform:translateY(-16px)}}
-@media (max-width:760px){
-  :root{--stage-w:min(100vw, calc(100svh * 390 / 680))}
-  .stage{width:var(--stage-w);height:auto;display:flex;flex-direction:column;padding:0 0 24px}
-  .stage .art-d{display:none}
-  .stage .art-m{display:block;position:static;order:2;width:100%;height:auto;aspect-ratio:390/470;flex:0 0 auto;inset:auto}
-  .h-top{position:static;order:1;padding:14px 16px 12px}
-  .h-nav{gap:12px;font-size:8.5px;letter-spacing:.02em}
-  .h-brand{font-size:9.5px}
-  .h-idx,.h-secs{display:none}
-  .h-msg{position:static;order:3;width:auto;margin:0 16px 10px;align-self:stretch}
-  .h-watch{position:static;order:4;width:auto;margin:0 16px;align-self:stretch;justify-content:space-between}
-}
+
 
 /* ---------- section system ---------- */
 .sec{position:relative;left:50%;transform:translateX(-50%);width:100vw;display:flex;align-items:center;justify-content:center}
@@ -227,73 +216,7 @@ html{overflow-x:clip}
 
 .cap{display:none}
 .sec .art-m{display:none}
-@media (max-width:760px){
-  .sec .stage{height:round(calc(var(--stage-w) * 600 / 390), 1px)}
-  .se-does .stage{height:round(calc(var(--stage-w) * 660 / 390), 1px)}
-  .se-how .stage{height:round(calc(var(--stage-w) * 680 / 390), 1px)}
-  .se-convo .stage{height:round(calc(var(--stage-w) * 600 / 390), 1px)}
-  .se-contact .stage{height:round(calc(var(--stage-w) * 460 / 390), 1px)}
-  .sec .art-d{display:none}.sec .art-m{display:block}
-  .vlabel{left:3.4%;padding-bottom:0;align-items:center}
-  .vlabel span{font-size:2.5cqw;letter-spacing:.3em}
-  .wa{width:8.6cqw;height:8.6cqw}
-  .pcard,.dcard,.cb{padding:2.2cqw 2.4cqw;border-radius:3.2cqw;gap:2.2cqw}
-  .pb{border-radius:1.8cqw;padding:1.6cqw 2.1cqw;gap:1.6cqw}
-  .pb p{font-size:3.05cqw;line-height:1.45}
-  .pb time{font-size:2.45cqw}
-  /* THE PROBLEM */
-  .pcards{position:absolute;inset:0}
-  .sec .pcard{display:none;position:absolute!important;left:6.2%!important;width:87.6%!important;height:11.6%!important}
-  .pcard:nth-child(1){display:flex;top:14%!important}
-  .pcard:nth-child(3){display:flex;top:30%!important}
-  .pcard:nth-child(6){display:flex;top:46%!important}
-  .pcard:nth-child(9){display:flex;top:62%!important}
-  .pcard:nth-child(12){display:flex;top:78%!important}
-  /* WHAT IT DOES */
-  .tray{left:15.4%!important;width:69.2%!important;height:19.7%!important;border-radius:2.4cqw}
-  .tray.t1{top:24%!important}
-  .tray.t2{top:52%!important}
-  .tray.t3{top:80%!important}
-  .tray-l{font-size:4.2cqw;top:-6.2cqw;letter-spacing:.06em}
-  .dcard{left:17%!important;width:66%!important;top:29.5%!important;height:10%!important;transform:rotate(-3deg)!important}
-  .dcard.d2{top:57.5%!important}
-  .dcard.d3{top:85.5%!important}
-  .dcard.sm .pb p{font-size:2.6cqw}
-  .dcard.sm .wa{width:7cqw;height:7cqw}
-  .dcard .wa{width:7cqw;height:7cqw}
-  .dcard .pb p{font-size:2.8cqw}
-  /* HOW IT WORKS */
-  .num{font-size:7cqw}
-  .n1{left:13%!important;top:9.6%!important}
-  .n2{left:13%!important;top:36.4%!important}
-  .n3{left:13%!important;top:76.2%!important}
-  .st1{left:6.2%!important;width:87.6%!important;top:14%!important;height:19.5%!important}
-  .st2{left:26.9%!important;width:46.2%!important;top:40.8%!important;height:31%!important}
-  .st3{left:6.2%!important;width:87.6%!important;top:80.6%!important;height:17.5%!important}
-  .rid,.rtx{font-size:2.85cqw}
-  .rid{width:14cqw}
-  .pmsg .pb p{font-size:2.6cqw}
-  .pmsg .pb time{font-size:2.1cqw}
-  .pb.big p{font-size:3.2cqw}
-  .pb.big time{font-size:2.4cqw}
-  .phone2{border-radius:6cqw}.pbody{border-radius:5.4cqw}
-  /* THE CONVERSATION */
-  .clab{display:none}
-  .cb{left:6.2%!important;width:87.6%!important}
-  .cb.b1{top:17%!important;height:15.5%!important}
-  .cb.b2{top:34.5%!important;height:18%!important}
-  .cb.b3{top:54.5%!important;height:15.5%!important}
-  .cb.b4{top:72%!important;height:18%!important}
-  .cb .pb p{font-size:3.05cqw}
-  .cb .cap{display:none}
-  .cb.b1 .cap,.cb.b2 .cap{display:block}
-  .cap{position:absolute;top:-4.2cqw;left:.4cqw;font-family:var(--mono);font-size:2.4cqw;
-    letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
-  /* CONTACT */
-  .cend{left:6.2%;bottom:7%}
-  .cend-t{font-size:4.6cqw;margin-bottom:.9cqw}
-  .cend-m{font-size:4cqw}
-}
+
 
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -308,12 +231,194 @@ html{overflow-x:clip}
 .static .tube{stroke-dashoffset:0!important}
 .static .dcard{transform:rotate(var(--rot,-4deg))!important}
 </style>
-<style>@media(max-width:700px){.pcards .pcard{left:22%!important;width:64%!important}.art-m{left:14px!important;right:14px!important;width:auto!important}.h-msg{max-width:calc(100% - 82px)!important;margin-right:64px!important}.h-watch{right:64px!important;margin-right:64px!important}}</style><style></style><style>.tray-l{font-size:clamp(12px,1.35vw,22px)!important;letter-spacing:.06em!important}</style><style>
+<style>
 /* thread wipes in once when its section arrives; safe default is fully visible */
 .js .hero .art .tube,.js .sec .art .tube{clip-path:inset(0 0 0 0);transition:clip-path .8s cubic-bezier(.25,.72,.28,1)}
 .js .hero .art:not(.in) .tube,.js .sec .art:not(.in) .tube{clip-path:inset(0 0 100% 0)}
 @media (prefers-reduced-motion:reduce){.js .hero .art .tube,.js .sec .art .tube{clip-path:none!important;transition:none!important}}
-</style></head>
+</style><style>
+.tray-l{font-size:clamp(12px,1.35vw,22px)!important;letter-spacing:.06em!important}
+/* ==========================================================================
+   MOBILE  (max-width:760px)
+   The desktop page is one fixed 1440x810 stage per section, with every card at
+   a hand-tuned percentage. On a 390px phone that collage is what broke: the
+   thread ran through the text, trays lost their cards and whole screens were
+   empty. Below 760px each section becomes a single flow column instead: a 44px
+   left gutter carries the thread, content runs from the gutter to the right
+   edge, and every height comes from the content itself.
+   ========================================================================== */
+@media (max-width:760px){
+:root{--gut:64px;--rodx:47px}
+html{overflow-x:clip}
+body{font-size:15px}
+
+/* ---------- header: in flow, never over the thread ---------- */
+.wrap{padding:0}
+.site-head{position:static;padding:13px 16px 9px;align-items:center}
+.h-brand{font-size:9.5px;line-height:1.5;letter-spacing:.02em}
+.h-nav{font-size:8.5px;letter-spacing:.02em;gap:14px}
+.h-idx,.h-secs{display:none}
+
+/* ---------- the thread (one SVG, injected at the end of body) ---------- */
+/* Desktop's thread is a chrome pipe: 16.3px stroke, bright specular band, dark
+   edges, a soft cast shadow. The mobile rod carries the same 16px width, the same
+   gradient stops sampled off the desktop tube, and a cast shadow, so the two read
+   as one material. */
+
+/* ---------- hero: brand, wordmark, one card, WATCH, one screen ---------- */
+.hero{display:block;left:auto;transform:none;width:100%;overflow-x:clip}
+.hero .stage{
+  position:relative;width:100%;max-width:none;height:auto;
+  min-height:64svh;
+  display:flex;flex-direction:column;justify-content:flex-end;padding:0;
+}
+.hero .art-d{display:none}
+/* the hero keeps its own chrome loop: the art fills the whole hero box, so the
+   tube's tail runs past the card (the card starts clear of it, at 64px) and leaves
+   through the hero's bottom edge, exactly where the section thread picks it up. */
+.hero .art-m{
+  display:block;position:absolute;inset:0;order:0;
+  width:100%;height:100%;margin:0;overflow:hidden;
+}
+.hero .h-msg{
+  position:static;order:3;margin:0 16px 0 var(--gut);width:auto;max-width:none;align-self:stretch;
+  padding:9px 11px;border-radius:12px;gap:10px;
+}
+.hero .h-wa{width:28px;height:28px}
+.hero .h-bubble{padding:8px 10px;gap:8px;font-size:12px;line-height:1.45}
+.hero .h-bubble time{font-size:9.5px}
+.hero .h-watch{
+  position:static;order:4;margin:12px 16px 0 var(--gut);width:auto;min-width:0;align-self:stretch;
+  justify-content:space-between;padding:13px 15px;font-size:10px;letter-spacing:.24em;
+}
+
+/* ---------- section shell ---------- */
+.sec{display:block;left:auto;transform:none;width:100%;position:relative;z-index:1}
+.mthread{display:block;position:absolute;left:0;width:100%;overflow:visible;pointer-events:none;z-index:0}
+.sec .stage{
+  position:relative;width:100%;max-width:none;height:auto;
+  display:grid;grid-template-columns:1fr;align-content:start;row-gap:12px;
+  padding:22px 16px 22px var(--gut);
+  container-type:inline-size;
+}
+.sec .art-d,.sec .art-m{display:none}
+
+/* section label: its own strip, never over the content */
+.vlabel{position:static;display:block;padding:0;margin:0}
+.vlabel span{
+  writing-mode:horizontal-tb;transform:none;font-size:10.5px;letter-spacing:.26em;
+  color:var(--ink);white-space:nowrap;
+}
+
+/* ---------- shared card pieces ---------- */
+.wa{width:30px;height:30px}
+.pb{border-radius:9px;padding:8px 10px;gap:8px}
+.pb p{font-size:12.5px;line-height:1.45}
+.pb time{font-size:10px;padding:0;margin-left:auto}
+.pcard,.dcard,.cb{padding:10px 12px;border-radius:14px;gap:10px}
+.pcard.pg .pb,.cb.cg .pb{background:#E9F2DC}
+
+/* ---------- THE PROBLEM: one column of questions ---------- */
+.pcards{position:static;inset:auto;display:flex;flex-direction:column;gap:11px;margin-top:6px}
+.sec .pcard{
+  display:none;position:static!important;left:auto!important;top:auto!important;
+  width:auto!important;height:auto!important;transform:none!important;opacity:1!important;
+  animation:none!important;box-shadow:0 1px 2px rgba(23,21,15,.10),0 8px 18px rgba(23,21,15,.07);
+}
+.sec .pcard:nth-child(1),.sec .pcard:nth-child(3),.sec .pcard:nth-child(6),
+.sec .pcard:nth-child(9),.sec .pcard:nth-child(12){display:flex}
+.sec .pcard .pb{background:#fff}
+.sec .pcard.pg .pb{background:#E9F2DC}
+
+/* ---------- WHAT IT DOES: three trays, each with its own card ---------- */
+.sec.se-does .stage{row-gap:36px}
+.sec .tray{
+  position:relative!important;left:auto!important;top:auto!important;
+  margin:0 0 0 -34px!important;width:calc(100% + 34px)!important;height:auto!important;
+  align-self:stretch;justify-self:stretch;border-radius:12px;z-index:1;
+}
+.sec .tray::before{left:10px;right:10px;top:10px;bottom:10px;height:auto;border-radius:8px}
+.sec .tray::after{display:none}
+.sec .mthread{display:none}
+.tray-l{
+  position:absolute;left:30px;top:-22px;font-size:11px!important;letter-spacing:.1em!important;color:var(--ink);
+}
+.sec .tray.t1{grid-area:2/1}
+.sec .tray.t2{grid-area:3/1}
+.sec .tray.t3{grid-area:4/1}
+.sec .dcard{
+  position:relative!important;left:auto!important;top:auto!important;
+  grid-column:1;align-self:center;justify-self:stretch;
+  margin:20px 18px 20px 34px;width:auto!important;height:auto!important;
+  transform:none!important;opacity:1!important;animation:none!important;z-index:2;
+  box-shadow:0 1px 2px rgba(23,21,15,.10),0 10px 20px rgba(23,21,15,.10);
+}
+.sec .dcard.d1{grid-area:2/1}
+.sec .dcard.d2{grid-area:3/1}
+.sec .dcard.d3{grid-area:4/1}
+.sec .dcard .wa{width:26px;height:26px}
+.sec .dcard .pb p,.sec .dcard.sm .pb p{font-size:11.5px;line-height:1.45}
+.sec .dcard .pb time,.sec .dcard.sm .pb time{font-size:9.5px}
+
+/* ---------- HOW IT WORKS: number above its own block ---------- */
+.num{position:static!important;left:auto!important;top:auto!important;
+  font-size:30px;line-height:1;margin:0 0 6px}
+.num.n1{grid-area:2/1}.num.n2{grid-area:4/1}.num.n3{grid-area:6/1}
+.st{position:relative!important;left:auto!important;top:auto!important;
+  width:auto!important;height:auto!important;justify-self:stretch}
+.st.st1{grid-area:3/1;height:170px!important;margin:0 0 26px}
+.st.st2{grid-area:5/1;height:352px!important;width:186px!important;justify-self:center;margin:0 0 26px}
+.st.st3{grid-area:7/1;height:120px!important}
+.reccard{border-radius:10px;padding:4px 0}
+.rec{gap:10px;padding:6px 12px}
+.rec+.rec::before{top:-1px}
+.rid{font-size:11px;width:58px}
+.rtx{font-size:11px;padding-left:10px}
+.recstack{bottom:-8px;height:10px;border-radius:0 0 8px 8px}
+.phone2{border-radius:24px;padding:5px;width:186px!important;height:206px!important;margin:0 auto}
+.pbody{inset:5px;border-radius:20px}
+.notch{top:9px;width:36%;height:6px;border-radius:4px}
+.phome{bottom:7px;width:36%;height:3px;border-radius:3px}
+.pmsg{left:6%;right:6%;top:24%;border-radius:10px;padding:8px 9px;gap:7px}
+.pmsg .wa{width:20px;height:20px}
+.pmsg .pb{padding:5px 7px;border-radius:7px}
+.pmsg .pb p{font-size:11px;line-height:1.45}
+.pmsg .pb time{font-size:9px}
+.card3{border-radius:12px;padding:10px}
+.pb.big{padding:10px 12px;gap:8px}
+.pb.big p{font-size:12.5px;line-height:1.5}
+.pb.big time{font-size:9.5px}
+
+/* ---------- THE CONVERSATION: bubbles inside the viewport ---------- */
+.clab{display:none}
+.sec .cb{
+  position:static!important;left:auto!important;top:auto!important;
+  width:auto!important;height:auto!important;margin:0 0 13px;
+  transform:none!important;opacity:1!important;animation:none!important;
+  border-radius:14px;padding:11px 13px;gap:9px;align-items:flex-start;
+}
+.sec .cb .pb{flex-direction:column;align-items:stretch;gap:5px;flex:1 1 auto;min-width:0}
+.sec .cb .pb p{font-size:12.5px;line-height:1.5}
+.sec .cb .pb time{font-size:9.5px;align-self:flex-end;margin:0}
+.cap{display:block;position:static;font-size:9.5px;letter-spacing:.18em;margin:0}
+.sec .cb .cap{display:block}
+
+/* ---------- CONTACT ---------- */
+.cend{position:static;left:auto;bottom:auto;margin-top:4px}
+.cend-t{font-size:16px;margin:0 0 4px}
+.cend-m{font-size:13px}
+.sec.se-contact .stage{padding-bottom:44px}
+
+/* ---------- no scroll-tied reveals on a phone ---------- */
+.js .pcard,.js .dcard,.js .cb,.js .num,
+.no-tl .pcard,.no-tl .dcard,.no-tl .cb,.no-tl .num{
+  animation:none!important;opacity:1!important;transform:none!important;
+}
+.js .cb .pb time,.no-tl .cb .pb time{animation:none!important;opacity:1!important;transform:none!important}
+}
+
+</style>
+</head>
 <body>
 <script>document.documentElement.className += " js";</script>
 <a class="skip" href="#system">Skip to the product</a>
@@ -360,7 +465,7 @@ html{overflow-x:clip}
         <g class="wordmark"><text x="140" y="620" font-family="Archivo Black, Archivo, Helvetica Neue, sans-serif" font-size="640" style="" textLength="1115" lengthAdjust="spacingAndGlyphs" fill="#111110">KOLAM</text></g>
         <g mask="url(#heroOver)"><g mask="url(#heroTxt)"><use class="tube" href="#rod-hero"/></g></g>
       </svg>
-      <svg class="art art-m" viewBox="0 0 390 470" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+      <svg class="art art-m" viewBox="0 0 390 340" preserveAspectRatio="xMidYMin meet" aria-hidden="true">
         <g class="dots"><circle cx="58" cy="168" r="6" fill="#131311"/></g>
         <use class="tube" href="#rod-heroM"/>
         <g class="wordmark"><text x="22" y="318" font-family="Archivo Black, Archivo, Helvetica Neue, sans-serif" font-size="170" style="" textLength="346" lengthAdjust="spacingAndGlyphs" fill="#111110">KOLAM</text></g>
@@ -554,5 +659,45 @@ html{overflow-x:clip}
   setTimeout(function(){arts.forEach(function(a){if(!a.classList.contains('in'))a.classList.add('in')})},1800);
 })();
 </script>
+
+<svg class="mthread" id="mthread" aria-hidden="true" viewBox="0 0 390 400" preserveAspectRatio="none" style="top:0;height:400px">
+  <defs>
+    <linearGradient id="mtG" gradientUnits="userSpaceOnUse" x1="38.85" y1="0" x2="55.15" y2="0">
+      <stop offset="0" stop-color="#191b1e"/><stop offset=".08" stop-color="#4a4d53"/>
+      <stop offset=".24" stop-color="#f6f8fb"/><stop offset=".38" stop-color="#c2c6cd"/>
+      <stop offset=".52" stop-color="#2b2d31"/><stop offset=".70" stop-color="#eef0f4"/>
+      <stop offset=".85" stop-color="#5c6067"/><stop offset="1" stop-color="#16181b"/>
+    </linearGradient>
+    <filter id="mtS" x="-40%" y="-3%" width="180%" height="106%"><feGaussianBlur stdDeviation="2.2"/></filter>
+  </defs>
+  <g fill="none" stroke-linecap="round">
+    <path d="" stroke="rgba(23,21,15,.17)" stroke-width="17" filter="url(#mtS)" transform="translate(2.2,3)"/>
+    <path d="" stroke="url(#mtG)" stroke-width="16.3"/>
+    <path d="" stroke="#ffffff" stroke-width="3.2" opacity=".72" transform="translate(-3.6,0)"/>
+    <path d="" stroke="#15171a" stroke-width="1.1" opacity=".45" transform="translate(6.4,0)"/>
+    <path d="" stroke="#ffffff" stroke-width=".9" opacity=".5" transform="translate(3,0)"/>
+  </g>
+</svg>
+<script>
+(function(){
+  var s=document.getElementById('mthread'); if(!s) return;
+  if(window.innerWidth>760){s.style.display='none';return;}
+  function size(){
+    var hero=document.querySelector('.hero .stage');
+    var con=document.querySelector('.se-contact .cend')||document.querySelector('.se-contact .stage');
+    if(!hero||!con) return;
+    var y0=Math.round(hero.getBoundingClientRect().bottom+window.scrollY-44);
+    var y1=Math.round(con.getBoundingClientRect().bottom+window.scrollY+10);
+    var H=Math.max(140,y1-y0);
+    s.style.top=y0+'px'; s.style.height=H+'px';
+    s.setAttribute('viewBox','0 0 390 '+H);
+    var d='M 350 -8 C 350 26, 47 20, 47 50 L 47 '+(H-6);
+    var ps=s.querySelectorAll('path'); for(var i=0;i<ps.length;i++) ps[i].setAttribute('d',d);
+  }
+  size(); window.addEventListener('resize',size); window.addEventListener('load',size);
+  document.addEventListener('DOMContentLoaded',size);
+})();
+</script>
+
 </body>
 </html>
