@@ -340,6 +340,8 @@ body{font-size:15px}
 .sec .tray::before{left:10px;right:10px;top:10px;bottom:10px;height:auto;border-radius:8px}
 .sec .tray::after{display:none}
 .sec .mthread{display:none}
+/* legal line under the contact block (desktop size; mobile override in the media query) */
+.clegal{font-family:var(--mono);font-size:1.05cqw;line-height:1.5;letter-spacing:.01em;color:rgba(42,40,34,.52);margin:.5cqw 0 0;max-width:34ch}
 .tray-l{
   position:absolute;left:30px;top:-22px;font-size:11px!important;letter-spacing:.1em!important;color:var(--ink);
 }
@@ -404,10 +406,11 @@ body{font-size:15px}
 .sec .cb .cap{display:block}
 
 /* ---------- CONTACT ---------- */
+.clegal{font-size:10.5px;line-height:1.45;margin:7px 0 0;max-width:34ch}
 .cend{position:static;left:auto;bottom:auto;margin-top:4px}
 .cend-t{font-size:16px;margin:0 0 4px}
 .cend-m{font-size:13px}
-.sec.se-contact .stage{padding-bottom:44px}
+.sec.se-contact .stage{padding-bottom:72px}
 
 /* ---------- no scroll-tied reveals on a phone ---------- */
 .js .pcard,.js .dcard,.js .cb,.js .num,
@@ -534,6 +537,7 @@ body{font-size:15px}
       <div class="cend">
         <p class="cend-t">Kolam</p>
         <p class="cend-m">Get in touch: <a href="mailto:hello@kolam.ai">hello@kolam.ai</a></p>
+        <p class="clegal">Kolam is a product of Status Saver · Derived Mind Technologies Private Limited</p>
       </div>
     </div>
   </section>
