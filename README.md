@@ -30,11 +30,11 @@ The client sends a message. The business gets a clean record and a shorter to-do
 
 <div align="center">
 
-<img src="docs/workflow.png" alt="Kolam workflow on Kipps.AI" width="100%">
+<img src="docs/workflow.gif" alt="Kolam workflow on Kipps.AI" width="100%">
 
 </div>
 
-An interactive version of this diagram lives in [`docs/workflow.html`](docs/workflow.html) — open it in any browser.
+A still version is in [`docs/workflow.png`](docs/workflow.png), and an interactive one in [`docs/workflow.html`](docs/workflow.html) — open it in any browser.
 
 ---
 
@@ -123,6 +123,12 @@ The agent reads these to answer and writes back to them when something changes, 
 
 Everything below is the live Kipps.AI workspace, not a mockup.
 
+<div align="center">
+
+<img src="docs/proof.gif" alt="The Kipps.AI workspace, screen by screen" width="100%">
+
+</div>
+
 | The agent and its instructions | The rules it follows |
 | --- | --- |
 | ![Kolam agent in Kipps.AI](docs/screenshots/agent-instructions.png) | ![Agent rules](docs/screenshots/agent-rules.png) |
@@ -153,7 +159,9 @@ Everything below is the live Kipps.AI workspace, not a mockup.
 
 ## Demo video
 
-▶ [**Watch the walkthrough**](docs/kolam-demo.mp4) — the agent taking a client from a greeting to a filed-status answer and an escalation, 1:26.
+▶ [**Watch the walkthrough on YouTube**](https://youtu.be/zgQ44bvVqHk) — the agent taking a client from a greeting to a filed-status answer and an escalation, 1:26.
+
+A copy of the same cut is in [`docs/kolam-demo.mp4`](docs/kolam-demo.mp4).
 
 ---
 
@@ -163,8 +171,10 @@ Everything below is the live Kipps.AI workspace, not a mockup.
 kolam/
 ├── README.md
 └── docs/
-    ├── workflow.png        # the workflow diagram above
+    ├── workflow.gif        # the animated workflow diagram above
+    ├── workflow.png        # still version
     ├── workflow.html       # interactive version
+    ├── proof.gif           # the workspace screens, animated
     ├── kolam-demo.mp4      # walkthrough of the working agent
     └── screenshots/        # the Kipps.AI workspace, proof of the build
 ```
