@@ -1,10 +1,6 @@
 <div align="center">
 
-# 🪷 Kolam
-
-### A WhatsApp agent that answers GST questions from each client's own record, and hands every out-of-scope ask to a human.
-
-Built for the **Kipps.AI Developer Hackathon — Season 2** · **Support track**
+<img src="docs/banner.png" alt="Kolam — a WhatsApp GST agent built on Kipps.AI" width="100%">
 
 `WhatsApp Business` · `Kipps.AI Agent` · `Kipps CMS` · `Campaign Webhook`
 
@@ -171,6 +167,7 @@ A copy of the same cut is in [`docs/kolam-demo.mp4`](docs/kolam-demo.mp4).
 kolam/
 ├── README.md
 └── docs/
+    ├── banner.png          # the title banner
     ├── workflow.gif        # the animated workflow diagram above
     ├── workflow.png        # still version
     ├── workflow.html       # interactive version
