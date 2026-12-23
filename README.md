@@ -157,8 +157,6 @@ Everything below is the live Kipps.AI workspace, not a mockup.
 
 ▶ [**Watch the walkthrough on YouTube**](https://youtu.be/zgQ44bvVqHk) — the agent taking a client from a greeting to a filed-status answer and an escalation, 1:26.
 
-A copy of the same cut is in [`docs/kolam-demo.mp4`](docs/kolam-demo.mp4).
-
 ---
 
 ## Reproduce it on Kipps.AI
@@ -185,7 +183,6 @@ kolam/
     ├── workflow.png        # still version
     ├── workflow.html       # interactive version
     ├── proof.gif           # the workspace screens, animated
-    ├── kolam-demo.mp4      # walkthrough of the working agent
     └── screenshots/        # the Kipps.AI workspace, proof of the build
 ```
 
