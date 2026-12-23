@@ -161,6 +161,19 @@ A copy of the same cut is in [`docs/kolam-demo.mp4`](docs/kolam-demo.mp4).
 
 ---
 
+## Reproduce it on Kipps.AI
+
+Everything Kolam is can be rebuilt inside a Kipps.AI account in six steps:
+
+1. **Agent.** Create a WhatsApp agent, rename it `Kolam`, and paste the instructions from the screens above: the three steps (SAVE / ACTION / FOLLOW-UP), the "answer only from the record" rule, the GSTIN read-back and the escalation rule.
+2. **Knowledge base.** Create `Kolam GST v1` and add the GST rule set (forms, due dates, penalties) plus one record per client.
+3. **Contact fields.** Create the custom fields on Contacts, then fill one contact to test against.
+4. **Campaign.** Create `State_Sync_Webhook`: a webhook trigger into a WhatsApp notification node, map the fields, then start the campaign so the workflow runs.
+5. **Channel.** Connect the WhatsApp Business number through Meta embedded signup and attach it to the agent.
+6. **Template.** Submit a Utility template for account events. Message the business number first to open the 24-hour service window, and the agent answers from there.
+
+---
+
 ## Repository layout
 
 ```text
