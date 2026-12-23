@@ -1,0 +1,85 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Kolam workflow</title>
+<style>
+  html,body{margin:0;background:#0a0a0a;font-family:Inter,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{width:1600px;height:980px;background:#0a0a0a;position:relative;overflow:hidden}
+  .t{position:absolute;left:64px;top:52px;color:#fff;font-size:38px;font-weight:600;letter-spacing:-0.5px}
+  .s{position:absolute;left:64px;top:106px;color:rgba(255,255,255,.45);font-size:19px}
+  .lane{position:absolute;top:186px;color:rgba(255,255,255,.32);font-size:12px;letter-spacing:2px}
+  .card{position:absolute;background:#121212;border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:20px 22px;box-sizing:border-box}
+  .card h3{margin:0 0 9px;color:#fff;font-size:19px;font-weight:600}
+  .card p{margin:0;color:rgba(255,255,255,.52);font-size:14px;line-height:1.5}
+  .card .tag{display:inline-block;margin-top:11px;font-size:11px;letter-spacing:1px;color:rgba(255,255,255,.4);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:5px 11px}
+  .num{position:absolute;top:-13px;left:20px;width:28px;height:28px;border-radius:50%;background:#fff;color:#000;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center}
+  svg{position:absolute;left:0;top:0;width:1600px;height:980px}
+  .foot{position:absolute;left:64px;bottom:40px;color:rgba(255,255,255,.28);font-size:13px}
+</style></head><body><div class="wrap">
+<div class="t">Kolam — WhatsApp GST compliance agent on Kipps.AI</div>
+<div class="s">Every client message answered from the client's own record, and every out-of-scope ask handed to a human.</div>
+
+<div class="lane" style="left:64px">1 · CLIENT</div>
+<div class="lane" style="left:361px">2 · KIPPS.AI INBOUND</div>
+<div class="lane" style="left:658px">3 · KOLAM AGENT</div>
+<div class="lane" style="left:955px">4 · KNOWLEDGE BASE</div>
+<div class="lane" style="left:1252px">5 · ACTION + FOLLOW-UP</div>
+
+<div class="card" style="left:64px;top:216px;width:257px;height:210px">
+  <div class="num">1</div><h3>Client</h3>
+  <p>Texts the business number on WhatsApp, the way they already do.</p>
+  <div class="tag">NO APP, NO PORTAL</div>
+</div>
+
+<div class="card" style="left:361px;top:216px;width:257px;height:210px">
+  <div class="num">2</div><h3>WhatsApp Business</h3>
+  <p>Connected Meta number. Approved Utility template for account events, free replies inside the 24 hour window.</p>
+  <div class="tag">KIPPS CAMPAIGN</div>
+</div>
+
+<div class="card" style="left:658px;top:216px;width:257px;height:210px">
+  <div class="num">3</div><h3>Kolam agent</h3>
+  <p>Reads the message, gates on role, collects the GSTIN, answers only from the record.</p>
+  <div class="tag">SAVE / ACTION / FOLLOW-UP</div>
+</div>
+
+<div class="card" style="left:955px;top:216px;width:257px;height:210px">
+  <div class="num">4</div><h3>Knowledge base</h3>
+  <p>GST rules: forms, due dates, penalties. Client records: GSTIN, scheme, period, pending documents.</p>
+  <div class="tag">KOLAM GST V1</div>
+</div>
+
+<div class="card" style="left:1252px;top:216px;width:284px;height:210px">
+  <div class="num">5</div><h3>Action + follow-up</h3>
+  <p>Answers the client, updates the contact fields, and schedules the next nudge before the due date.</p>
+  <div class="tag">CMS CONTACT UPDATED</div>
+</div>
+
+<div class="card" style="left:64px;top:500px;width:554px;height:190px">
+  <h3>Contact record, 13 custom fields</h3>
+  <p>GSTIN, PAN, filing scheme, active period, pending documents, filing status, ARN, role and more, so the agent answers with the client's facts instead of generic text.</p>
+  <div class="tag">KIPPS CMS</div>
+</div>
+
+<div class="card" style="left:658px;top:500px;width:554px;height:190px">
+  <h3>Three outcomes on every inbound</h3>
+  <p><strong style="color:#fff">IN SCOPE, ON RECORD</strong> — answered from the client's record.<br>
+     <strong style="color:#fff">IN SCOPE, NEEDS JUDGEMENT</strong> — collected and queued for the clerk.<br>
+     <strong style="color:#fff">OUT OF SCOPE</strong> — escalated to a human, logged as a billable item.</p>
+  <div class="tag">HUMAN STAYS IN THE LOOP</div>
+</div>
+
+<div class="card" style="left:64px;top:742px;width:1472px;background:#0d0d0d">
+  <h3 style="margin-bottom:7px">Campaign <span style="color:rgba(255,255,255,.55)">State_Sync_Webhook</span></h3>
+  <p>Webhook trigger → WhatsApp notification node → agent reply. Test payload accepted, run shows Completed, and the same record drives both the message and the follow-up.</p>
+</div>
+
+<svg>
+  <defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="rgba(255,255,255,.45)"/></marker></defs>
+  <line x1="324" y1="321" x2="352" y2="321" stroke="rgba(255,255,255,.45)" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="621" y1="321" x2="649" y2="321" stroke="rgba(255,255,255,.45)" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="918" y1="321" x2="946" y2="321" stroke="rgba(255,255,255,.45)" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="1215" y1="321" x2="1243" y2="321" stroke="rgba(255,255,255,.45)" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="786" y1="428" x2="786" y2="492" stroke="rgba(255,255,255,.35)" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="341" y1="428" x2="341" y2="492" stroke="rgba(255,255,255,.35)" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="786" y1="692" x2="786" y2="734" stroke="rgba(255,255,255,.25)" stroke-width="2" marker-end="url(#a)"/>
+</svg>
+<div class="foot">Built for Kipps.AI Developer Hackathon Season 2 — Support track</div>
+</div></body></html>
