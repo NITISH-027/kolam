@@ -155,7 +155,7 @@ Everything below is the live Kipps.AI workspace, not a mockup.
 
 ## Demo video
 
-▶ [**Watch the walkthrough on YouTube**](https://youtu.be/zgQ44bvVqHk) — the agent taking a client from a greeting to a filed-status answer and an escalation, 1:26.
+▶ [**Watch the walkthrough on YouTube**](https://youtu.be/G6-DW3EtDaY) — the agent taking a client from a greeting to a filed-status answer and an escalation, 1:26.
 
 ---
 
